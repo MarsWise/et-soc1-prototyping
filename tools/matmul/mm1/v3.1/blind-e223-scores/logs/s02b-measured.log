@@ -1,0 +1,7 @@
+Sat 21 Nov 2026 07:29:51 PST step 2b forecasts (4th run: the check counts as ints): slot job start; load 0.96
+numpy scalars converted to Python numbers for the JSON file (exact): {} where: {"MM1-v3/s_V float64": 268, "MM1-v3/G_W float64": 268, "MM1-v3/die_start_c float64": 268, "MM1-v2/T_op_us float64": 268, "MM1-v2/cyc_wall float64": 268, "MM1-v2/cyc_mean float64": 268, "MM1-v2/sec_pass float64": 268, "MM1-v2/sec_gemm_model float64": 268, "MM1-v2/W_A float64": 268, "MM1-v2/W_B float64": 268, "MM1-v2/W_fc float64": 268, "MM1-v2/J_over_idle_pass float64": 268, "MM1-v2 (V_mv None, as coded)/T_op_us float64": 268, "MM1-v2 (V_mv None, as coded)/cyc_wall float64": 268, "MM1-v2 (V_mv None, as coded)/cyc_mean float64": 268, "MM1-v2 (V_mv None, as coded)/sec_pass float64": 268, "MM1-v2 
+measured conditions: runs 268 checks {"MM1-v3.3 = MM1-v3.2 (wall, W)": 268, "posimb in scope": 185, "posimb-mask in scope": 185, "L3S in domain": 83, "energy FORECAST, every column": 268, "MM1-v2 V_mv given": 268, "MM1-v2 differs from as-coded (wall)": 0, "MM1-v2 differs from as-coded (W)": 268}
+made {"l3s_records_made": 33, "posimb_features_made": 133, "posimb_mask_features_made": 117}
+d1ef999ad8b543f5b11339d8c469e8d2183c5d0767eea3dd623925b076ebca70 work/step2/fc-measured-decl.json
+seconds 70.2
+Sat 21 Nov 2026 07:31:01 PST step 2b forecasts (4th run: the check counts as ints): slot job end rc 0; load 2.04

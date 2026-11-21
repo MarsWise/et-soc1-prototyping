@@ -1,0 +1,187 @@
+{
+ "ALL_EQUAL": true,
+ "cases_mine": 232,
+ "labels": {
+  "a2c0-S1": {
+   "first_card_command_pst": "02:50:39.312",
+   "min_after_amend_post": 10.103,
+   "min_after_decl_post": 26.883,
+   "scorer_label": [
+    "BLIND",
+    "BLIND"
+   ]
+  },
+  "a2c0-S2": {
+   "first_card_command_pst": "03:30:38.649",
+   "min_after_amend_post": 50.092,
+   "min_after_decl_post": 66.872,
+   "scorer_label": [
+    "BLIND",
+    "BLIND"
+   ]
+  },
+  "a2c0-S3": {
+   "first_card_command_pst": "04:08:32.022",
+   "min_after_amend_post": 87.981,
+   "min_after_decl_post": 104.761,
+   "scorer_label": [
+    "BLIND",
+    "BLIND"
+   ]
+  }
+ },
+ "labels_all_blind_both": true,
+ "partA_cells": 105,
+ "partA_diffs": [],
+ "partA_equal": 105,
+ "rms_cells": 21,
+ "rms_diffs": [],
+ "rms_equal": 21,
+ "runs_energy_ok_mine": 264,
+ "runs_time_ok_mine": 268,
+ "tallies": {
+  "D0 MM1-v3.3 vs MM1-v3.2 H1": {
+   "equal": true,
+   "mine": [
+    0,
+    0,
+    232
+   ],
+   "scorer": [
+    0,
+    0,
+    232
+   ]
+  },
+  "D1 MM1-v3.2 vs MM1-v3.1 H1": {
+   "equal": true,
+   "mine": [
+    78,
+    64,
+    90
+   ],
+   "scorer": [
+    78,
+    64,
+    90
+   ]
+  },
+  "D1 MM1-v3.2 vs MM1-v3.1 H4": {
+   "equal": true,
+   "mine": [
+    2,
+    116,
+    110
+   ],
+   "scorer": [
+    2,
+    116,
+    110
+   ]
+  },
+  "D2 MM1-v3.2 vs MM1-v3 H1": {
+   "equal": true,
+   "mine": [
+    71,
+    48,
+    113
+   ],
+   "scorer": [
+    71,
+    48,
+    113
+   ]
+  },
+  "D2 MM1-v3.2 vs MM1-v3 H4": {
+   "equal": true,
+   "mine": [
+    0,
+    83,
+    145
+   ],
+   "scorer": [
+    0,
+    83,
+    145
+   ]
+  },
+  "D3 posimb-mask vs MM1-v3.2 PLACE H1": {
+   "equal": true,
+   "mine": [
+    60,
+    53,
+    28
+   ],
+   "scorer": [
+    60,
+    53,
+    28
+   ]
+  },
+  "D3a mesh vs MM1-v3.2 PLACE H1": {
+   "equal": true,
+   "mine": [
+    61,
+    58,
+    22
+   ],
+   "scorer": [
+    61,
+    58,
+    22
+   ]
+  },
+  "D3a mesh vs MM1-v3.2 PLACE H5": {
+   "equal": true,
+   "mine": [
+    38,
+    48,
+    53
+   ],
+   "scorer": [
+    38,
+    48,
+    53
+   ]
+  },
+  "D3a reference vs MM1-v3.2 PLACE H1": {
+   "equal": true,
+   "mine": [
+    74,
+    41,
+    26
+   ],
+   "scorer": [
+    74,
+    41,
+    26
+   ]
+  },
+  "D3a reference vs MM1-v3.2 PLACE H5": {
+   "equal": true,
+   "mine": [
+    58,
+    25,
+    56
+   ],
+   "scorer": [
+    58,
+    25,
+    56
+   ]
+  },
+  "D3b mesh vs posimb-mask PLACE H1": {
+   "equal": true,
+   "mine": [
+    58,
+    50,
+    33
+   ],
+   "scorer": [
+    58,
+    50,
+    33
+   ]
+  }
+ }
+}

@@ -1,0 +1,5 @@
+Sat 21 Nov 2026 07:22:40 PST step 2b nominal self-check (the declared caller imported unchanged, all 695 cases at the declared nominal conditions): slot job start; load 0.49
+nominal self-check {"cases": 695, "vs_fc-nominal.json": {"fields": 193210, "differ": 0, "first": []}, "vs_forecasts-nominal-e223.json": {"fields": 193210, "differ": 0, "first": []}, "made_keys_equal_frozen (REPORTED: the frozen run made its maker checks first, in the same process)": {"l3s_records_made": [false, 33, 31], "posimb_features_made": [true, 133, 133], "posimb_mask_features_made": [true, 117, 117]}, "VERDICT": "SAME PROCEDURE: the imported caller re-makes the frozen nominal forecasts bit for bit"}
+68eeaf282a2aa13f4edff6a18aab4c17f9a7d960d4c342ac2184f60ba14938d8 work/step2/nominal-check-decl.json
+seconds 75.5
+Sat 21 Nov 2026 07:23:56 PST step 2b nominal self-check (the declared caller imported unchanged, all 695 cases at the declared nominal conditions): slot job end rc 0; load 0.86

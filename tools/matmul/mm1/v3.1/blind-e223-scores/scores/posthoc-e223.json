@@ -1,0 +1,2081 @@
+{
+ "E1 (W over idle given t) by class, no twin (rms %, bias %, n)": {
+  "v2": {
+   "CELL111": [
+    3.7454402571669,
+    3.742098166099117,
+    6
+   ],
+   "EDGE": [
+    5.734568770256278,
+    -3.05736299445705,
+    17
+   ],
+   "GATE": [
+    2.751227114761871,
+    -1.5382281353709382,
+    10
+   ],
+   "KIND": [
+    6.076001976846704,
+    3.988884326214789,
+    17
+   ],
+   "L3": [
+    4.578881072451906,
+    1.0485886065204322,
+    13
+   ],
+   "PLACE": [
+    3.6958719240269695,
+    1.8987180475711067,
+    138
+   ],
+   "SHAPE": [
+    4.273241566738132,
+    4.102714336672279,
+    6
+   ],
+   "WIDE": [
+    11.018815306493103,
+    10.940476256167798,
+    17
+   ],
+   "all": [
+    5.034562695769749,
+    2.2730593531572834,
+    224
+   ]
+  },
+  "v3": {
+   "CELL111": [
+    2.6978532279165606,
+    -2.681354762238238,
+    6
+   ],
+   "EDGE": [
+    2.934260512648004,
+    -0.6500307172772175,
+    17
+   ],
+   "GATE": [
+    7.326360706034925,
+    -7.005277024201048,
+    10
+   ],
+   "KIND": [
+    2.748338366231646,
+    -1.3114231447985225,
+    15
+   ],
+   "L3": [
+    3.377319603723719,
+    -1.7021794167602018,
+    11
+   ],
+   "PLACE": [
+    4.7860151537808635,
+    -3.659875972194752,
+    137
+   ],
+   "SHAPE": [
+    2.4908425111263766,
+    -2.2567457824796446,
+    6
+   ],
+   "WIDE": [
+    2.8667158185121044,
+    2.6846885575011483,
+    17
+   ],
+   "all": [
+    4.421104668878682,
+    -2.762057165175946,
+    219
+   ]
+  },
+  "v31": {
+   "CELL111": [
+    2.885301971677932,
+    -2.869943596054684,
+    6
+   ],
+   "EDGE": [
+    3.2203002291044838,
+    -1.215465216476154,
+    17
+   ],
+   "GATE": [
+    6.534999135586992,
+    -6.152453077035882,
+    10
+   ],
+   "KIND": [
+    2.7324962375057646,
+    -0.9674142980766446,
+    15
+   ],
+   "L3": [
+    3.353227543713107,
+    -1.5311291030360754,
+    11
+   ],
+   "PLACE": [
+    4.215056895682223,
+    -2.8194729874664115,
+    137
+   ],
+   "SHAPE": [
+    1.704970270305145,
+    -1.3124508903039251,
+    6
+   ],
+   "WIDE": [
+    3.5201757393522657,
+    3.369181926829107,
+    17
+   ],
+   "all": [
+    4.026810289122512,
+    -2.135283778538608,
+    219
+   ]
+  },
+  "v32": {
+   "CELL111": [
+    6.400238428606904,
+    -6.393819472218123,
+    6
+   ],
+   "EDGE": [
+    3.269349190732037,
+    -1.1162801703629404,
+    17
+   ],
+   "GATE": [
+    8.407983531053233,
+    -7.938489781904335,
+    10
+   ],
+   "KIND": [
+    2.901456849573705,
+    -1.0633228792358833,
+    15
+   ],
+   "L3": [
+    3.2035206989484006,
+    -1.3151293646741917,
+    11
+   ],
+   "PLACE": [
+    6.175830671723799,
+    -5.478689719851302,
+    137
+   ],
+   "SHAPE": [
+    4.212123092151901,
+    -3.6687358631478504,
+    6
+   ],
+   "WIDE": [
+    4.066231169016663,
+    3.9474871742908286,
+    17
+   ],
+   "all": [
+    5.648140670594395,
+    -3.9845957469591227,
+    219
+   ]
+  }
+ },
+ "mesh": {
+  "E2 misses that are T1 misses": {
+   "also_T1_miss": 21,
+   "not_a_T1_miss": 12
+  },
+  "E4 misses that are T1 misses": {
+   "also_T1_miss": 21,
+   "not_a_T1_miss": 5
+  },
+  "T1 misses by held-out set": {
+   "HO-Ccard": 3,
+   "HO-G": 3,
+   "HO-GATE": 3,
+   "HO-P1": 3,
+   "HO-P2": 1,
+   "HO-P34": 2,
+   "HO-S": 1,
+   "HO-TW": 1
+  },
+  "misses_by_rule_class_maske221": {
+   "E2|GATE|not MASKE221": 5,
+   "E2|PLACE|MASKE221": 25,
+   "E2|PLACE|not MASKE221": 3,
+   "E4|GATE|not MASKE221": 3,
+   "E4|PLACE|MASKE221": 20,
+   "E4|PLACE|not MASKE221": 3,
+   "T1|GATE|not MASKE221": 2,
+   "T1|PLACE|MASKE221": 18,
+   "T1|PLACE|not MASKE221": 4,
+   "T2|EDGE|not MASKE221": 4,
+   "T2|L3|not MASKE221": 1,
+   "T2|PLACE|MASKE221": 4
+  },
+  "part A post hoc on aifoundry2 card 0, FULL mask only": {
+   "E1": [
+    "PASS",
+    46,
+    46
+   ],
+   "E2": [
+    "PASS",
+    46,
+    46
+   ],
+   "E3": [
+    "PASS",
+    46,
+    46
+   ],
+   "E4": [
+    "PASS",
+    46,
+    46
+   ],
+   "T1": [
+    "PASS",
+    41,
+    41
+   ],
+   "T2": [
+    "FAIL",
+    36,
+    41
+   ],
+   "T3": [
+    "PASS",
+    41,
+    41
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, MASKE221 only": {
+   "E1": [
+    "PASS",
+    97,
+    102
+   ],
+   "E2": [
+    "FAIL",
+    77,
+    102
+   ],
+   "E3": [
+    "PASS",
+    101,
+    102
+   ],
+   "E4": [
+    "FAIL",
+    82,
+    102
+   ],
+   "T1": [
+    "FAIL",
+    85,
+    103
+   ],
+   "T2": [
+    "PASS",
+    99,
+    103
+   ],
+   "T3": [
+    "FAIL",
+    85,
+    103
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, PLACE only": {
+   "E1": [
+    "PASS",
+    114,
+    120
+   ],
+   "E2": [
+    "FAIL",
+    92,
+    120
+   ],
+   "E3": [
+    "PASS",
+    119,
+    120
+   ],
+   "E4": [
+    "FAIL",
+    97,
+    120
+   ],
+   "T1": [
+    "FAIL",
+    99,
+    121
+   ],
+   "T2": [
+    "PASS",
+    117,
+    121
+   ],
+   "T3": [
+    "FAIL",
+    99,
+    121
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, SUB masks only": {
+   "E1": [
+    "PASS",
+    144,
+    150
+   ],
+   "E2": [
+    "FAIL",
+    117,
+    150
+   ],
+   "E3": [
+    "PASS",
+    149,
+    150
+   ],
+   "E4": [
+    "FAIL",
+    124,
+    150
+   ],
+   "T1": [
+    "FAIL",
+    128,
+    152
+   ],
+   "T2": [
+    "PASS",
+    148,
+    152
+   ],
+   "T3": [
+    "FAIL",
+    128,
+    152
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, outside MASKE221": {
+   "E1": [
+    "PASS",
+    93,
+    94
+   ],
+   "E2": [
+    "PASS",
+    86,
+    94
+   ],
+   "E3": [
+    "PASS",
+    94,
+    94
+   ],
+   "E4": [
+    "PASS",
+    88,
+    94
+   ],
+   "T1": [
+    "PASS",
+    84,
+    90
+   ],
+   "T2": [
+    "PASS",
+    85,
+    90
+   ],
+   "T3": [
+    "PASS",
+    84,
+    90
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, outside PLACE": {
+   "E1": [
+    "PASS",
+    76,
+    76
+   ],
+   "E2": [
+    "PASS",
+    71,
+    76
+   ],
+   "E3": [
+    "PASS",
+    76,
+    76
+   ],
+   "E4": [
+    "PASS",
+    73,
+    76
+   ],
+   "T1": [
+    "PASS",
+    70,
+    72
+   ],
+   "T2": [
+    "PASS",
+    67,
+    72
+   ],
+   "T3": [
+    "PASS",
+    70,
+    72
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, subset masks with shire 14": {
+   "E1": [
+    "PASS",
+    79,
+    82
+   ],
+   "E2": [
+    "FAIL",
+    73,
+    82
+   ],
+   "E3": [
+    "PASS",
+    81,
+    82
+   ],
+   "E4": [
+    "PASS",
+    74,
+    82
+   ],
+   "T1": [
+    "PASS",
+    75,
+    83
+   ],
+   "T2": [
+    "PASS",
+    82,
+    83
+   ],
+   "T3": [
+    "PASS",
+    75,
+    83
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, subset masks without shire 14": {
+   "E1": [
+    "PASS",
+    65,
+    68
+   ],
+   "E2": [
+    "FAIL",
+    44,
+    68
+   ],
+   "E3": [
+    "PASS",
+    68,
+    68
+   ],
+   "E4": [
+    "FAIL",
+    50,
+    68
+   ],
+   "T1": [
+    "FAIL",
+    53,
+    69
+   ],
+   "T2": [
+    "PASS",
+    66,
+    69
+   ],
+   "T3": [
+    "FAIL",
+    53,
+    69
+   ]
+  },
+  "worst 20 cases by |T1|": [
+   {
+    "case": "aifoundry2 card 0|gemmL1x10x10|fp32|zeros|0xeeeeeeee",
+    "class": "PLACE",
+    "e_wall_pct": -19.28796261685314,
+    "ho_sets": "HO-S",
+    "n_shires": "24"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x21",
+    "class": "PLACE",
+    "e_wall_pct": -17.659901970224013,
+    "ho_sets": "",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x1",
+    "class": "PLACE",
+    "e_wall_pct": -17.237904374506485,
+    "ho_sets": "",
+    "n_shires": "1"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x1c6",
+    "class": "GATE",
+    "e_wall_pct": -16.867667227940288,
+    "ho_sets": "HO-GATE",
+    "n_shires": "5"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x84218421",
+    "class": "PLACE",
+    "e_wall_pct": -13.683440258351753,
+    "ho_sets": "HO-G;HO-GATE",
+    "n_shires": "8"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0xf",
+    "class": "PLACE",
+    "e_wall_pct": -13.535121142293105,
+    "ho_sets": "",
+    "n_shires": "4"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x4008",
+    "class": "PLACE",
+    "e_wall_pct": -12.423601864046802,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL2x6x10|fp32|zeros|0x22222222",
+    "class": "PLACE",
+    "e_wall_pct": -12.205597977550585,
+    "ho_sets": "HO-Ccard",
+    "n_shires": "8"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x18",
+    "class": "PLACE",
+    "e_wall_pct": -12.072546948731066,
+    "ho_sets": "HO-P2",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x1e",
+    "class": "PLACE",
+    "e_wall_pct": -11.82313536502143,
+    "ho_sets": "HO-GATE;HO-P34",
+    "n_shires": "4"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x20",
+    "class": "PLACE",
+    "e_wall_pct": -11.546946107609857,
+    "ho_sets": "",
+    "n_shires": "1"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0xa5a5a5a5",
+    "class": "GATE",
+    "e_wall_pct": -11.344269937488082,
+    "ho_sets": "HO-TW",
+    "n_shires": "16"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL2x6x10|fp32|zeros|0x44444444",
+    "class": "PLACE",
+    "e_wall_pct": -10.948775339897942,
+    "ho_sets": "HO-Ccard",
+    "n_shires": "8"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|int8|zeros|0x400",
+    "class": "PLACE",
+    "e_wall_pct": -10.643037860189274,
+    "ho_sets": "",
+    "n_shires": "1"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x408",
+    "class": "PLACE",
+    "e_wall_pct": -10.601025895355365,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x77777777",
+    "class": "PLACE",
+    "e_wall_pct": 10.480968789008438,
+    "ho_sets": "",
+    "n_shires": "24"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp16|zeros|0x400",
+    "class": "PLACE",
+    "e_wall_pct": -10.353385146518812,
+    "ho_sets": "",
+    "n_shires": "1"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0xffff",
+    "class": "PLACE",
+    "e_wall_pct": -10.27610357186104,
+    "ho_sets": "",
+    "n_shires": "16"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x7bde7bde",
+    "class": "PLACE",
+    "e_wall_pct": -10.267995937472275,
+    "ho_sets": "HO-G",
+    "n_shires": "24"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x21",
+    "class": "PLACE",
+    "e_wall_pct": -10.246221177253966,
+    "ho_sets": "",
+    "n_shires": "2"
+   }
+  ]
+ },
+ "mesh vs MM1-v3.2 on PLACE (wall), why the sign test ties": {
+  "MM1-v3.2 closer by 0.005-0.05": 45,
+  "MM1-v3.2 closer by more than 0.05 (ln)": 13,
+  "cases": 141,
+  "median_d": 0.0,
+  "mesh closer by 0.005-0.05": 21,
+  "mesh closer by more than 0.05 (ln)": 40,
+  "rms over PLACE, every case: MM1-v3.2, mesh": [
+   12.447746375737218,
+   6.517816169116497
+  ],
+  "the 10 largest mesh losses": [
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x4008",
+    "mesh_e_pct": -12.423601864046802,
+    "v32_e_pct": -1.687711836585437
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x21",
+    "mesh_e_pct": -10.246221177253966,
+    "v32_e_pct": 0.9315382890175972
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x18",
+    "mesh_e_pct": -12.072546948731066,
+    "v32_e_pct": -3.2361131933547282
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x1c",
+    "mesh_e_pct": -10.1697605838448,
+    "v32_e_pct": -1.2391315405942183
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x1e",
+    "mesh_e_pct": -11.82313536502143,
+    "v32_e_pct": -5.688253918952291
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x410",
+    "mesh_e_pct": -9.99604610206326,
+    "v32_e_pct": -3.884522249765332
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x408",
+    "mesh_e_pct": -10.601025895355365,
+    "v32_e_pct": -4.53060195529118
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x402",
+    "mesh_e_pct": -10.098362270582372,
+    "v32_e_pct": -3.9938439190070563
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp32|zeros|0x400",
+    "mesh_e_pct": -10.305202836242911,
+    "v32_e_pct": -4.220725350469456
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x12x8|fp16|zeros|0x400",
+    "mesh_e_pct": -10.353385146518812,
+    "v32_e_pct": -4.272197557267853
+   }
+  ],
+  "the 10 largest mesh wins": [
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x4000",
+    "mesh_e_pct": 7.239781617101038,
+    "v32_e_pct": 45.66698974477574
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x4002",
+    "mesh_e_pct": 4.132421446160084,
+    "v32_e_pct": 40.655493997815626
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x4010",
+    "mesh_e_pct": 5.5046646544233635,
+    "v32_e_pct": 41.977832847418675
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x4004",
+    "mesh_e_pct": 3.660037812088368,
+    "v32_e_pct": 37.61491415657687
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0xa",
+    "mesh_e_pct": 4.938818516447818,
+    "v32_e_pct": 37.60187800949826
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x1c",
+    "mesh_e_pct": -1.5163769756299184,
+    "v32_e_pct": 19.19494643406128
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x10x10|fp32|zeros|0x4000",
+    "mesh_e_pct": 9.585451469789508,
+    "v32_e_pct": 27.247763458596342
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x10x10|fp32|zeros|0x4002",
+    "mesh_e_pct": 8.322402318620536,
+    "v32_e_pct": 25.265703271883886
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x10x10|fp32|zeros|0x4010",
+    "mesh_e_pct": 8.618789338660537,
+    "v32_e_pct": 25.28023634211971
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x4008",
+    "mesh_e_pct": -3.5294696188012065,
+    "v32_e_pct": 19.544799314671014
+   }
+  ],
+  "ties (|d| <= 0.005)": 22
+ },
+ "scope": "aifoundry2 card 0 (the only card with committed E223 sessions)",
+ "scores_json_sha256": "39116ebe0f21fea0179f93fb56f66ad01824234a7fa1b1ac6dd1df6d68d082a2",
+ "subset wall by shire count and the shire-14 bit (every case, twins included; rms %, bias %, n)": {
+  "ceil": {
+   "PLACE|1": [
+    7.260495606334668,
+    -1.157706905743845,
+    29
+   ],
+   "PLACE|16-31": [
+    5.709596955767052,
+    -0.14210578868206758,
+    24
+   ],
+   "PLACE|2-3": [
+    10.782920083409604,
+    4.667048023055948,
+    57
+   ],
+   "PLACE|4-7": [
+    2.5656932839641633,
+    0.008360024225161541,
+    12
+   ],
+   "PLACE|8-15": [
+    4.24062675227719,
+    0.3001263765325513,
+    19
+   ],
+   "every subset case|no shire 14": [
+    7.520438368059411,
+    -0.7011224013580172,
+    80
+   ],
+   "every subset case|shire 14 in the mask": [
+    7.937248859886463,
+    2.7751071286269604,
+    93
+   ],
+   "other subset|1": [
+    6.536407832120984,
+    -1.6565586224323852,
+    11
+   ],
+   "other subset|16-31": [
+    5.290360634958,
+    -0.28167333396500754,
+    15
+   ],
+   "other subset|4-7": [
+    5.421066440931902,
+    -2.5124395625706732,
+    4
+   ],
+   "other subset|8-15": [
+    2.911773115401291,
+    -0.1741228019441432,
+    2
+   ]
+  },
+  "mesh": {
+   "PLACE|1": [
+    6.711081487783577,
+    -1.2006594862667803,
+    29
+   ],
+   "PLACE|16-31": [
+    7.758622823641416,
+    -3.434331806828808,
+    24
+   ],
+   "PLACE|2-3": [
+    5.879253724658465,
+    -0.9614860137271577,
+    57
+   ],
+   "PLACE|4-7": [
+    6.205411203944091,
+    -4.884922517678938,
+    12
+   ],
+   "PLACE|8-15": [
+    6.516361450220222,
+    -3.6154089968580987,
+    19
+   ],
+   "every subset case|no shire 14": [
+    7.032602537319206,
+    -4.259196845452579,
+    80
+   ],
+   "every subset case|shire 14 in the mask": [
+    5.77193584928991,
+    -0.29062301082012715,
+    93
+   ],
+   "other subset|1": [
+    3.3001495256562277,
+    -0.15268500470622115,
+    11
+   ],
+   "other subset|16-31": [
+    5.541918094580561,
+    -1.4738262369793178,
+    15
+   ],
+   "other subset|4-7": [
+    9.890658746884307,
+    -8.385399964755832,
+    4
+   ],
+   "other subset|8-15": [
+    6.82537554984757,
+    -5.537763388234734,
+    2
+   ]
+  },
+  "p": {
+   "PLACE|1": [
+    13.054757624890911,
+    5.740626029202684,
+    29
+   ],
+   "PLACE|16-31": [
+    7.536772804151316,
+    -2.930200649283409,
+    24
+   ],
+   "PLACE|2-3": [
+    15.441460239646682,
+    9.671917009210125,
+    57
+   ],
+   "PLACE|4-7": [
+    2.532057973677185,
+    -0.30313941925168103,
+    12
+   ],
+   "PLACE|8-15": [
+    7.5139832294219095,
+    -0.4440792496246211,
+    19
+   ],
+   "every subset case|no shire 14": [
+    8.685187649246656,
+    1.3969526870745759,
+    80
+   ],
+   "every subset case|shire 14 in the mask": [
+    13.206857493341776,
+    5.496428073247066,
+    93
+   ],
+   "other subset|1": [
+    7.516781843838347,
+    2.1002727914842216,
+    11
+   ],
+   "other subset|16-31": [
+    5.504132485343047,
+    -1.421663843887019,
+    15
+   ],
+   "other subset|4-7": [
+    5.093904616121898,
+    -2.1933567217469556,
+    4
+   ],
+   "other subset|8-15": [
+    3.852842230513281,
+    -2.729010199127674,
+    2
+   ]
+  },
+  "pm": {
+   "PLACE|1": [
+    8.127952311033516,
+    0.45872754798826565,
+    29
+   ],
+   "PLACE|16-31": [
+    9.83135514966898,
+    -5.5276739090397,
+    24
+   ],
+   "PLACE|2-3": [
+    8.990115777918815,
+    -0.09942757029238776,
+    57
+   ],
+   "PLACE|4-7": [
+    7.961945753318542,
+    -5.454774653509343,
+    12
+   ],
+   "PLACE|8-15": [
+    10.705892827381879,
+    -6.65611686380001,
+    19
+   ],
+   "every subset case|no shire 14": [
+    7.598452527561069,
+    -1.9655012505397849,
+    80
+   ],
+   "every subset case|shire 14 in the mask": [
+    9.526749770271843,
+    -2.4531129657110657,
+    93
+   ],
+   "other subset|1": [
+    4.577807295818303,
+    -0.24466781808476198,
+    11
+   ],
+   "other subset|16-31": [
+    5.493825051508845,
+    -1.442420156592651,
+    15
+   ],
+   "other subset|4-7": [
+    11.936541265966563,
+    -9.877121505531195,
+    4
+   ],
+   "other subset|8-15": [
+    3.5683924663549096,
+    -2.2957543990467344,
+    2
+   ]
+  },
+  "v31": {
+   "PLACE|1": [
+    13.37592807027193,
+    5.900658011107579,
+    29
+   ],
+   "PLACE|16-31": [
+    7.590374498117761,
+    -2.7664535452610455,
+    24
+   ],
+   "PLACE|2-3": [
+    15.296810149292336,
+    9.304332530657412,
+    57
+   ],
+   "PLACE|4-7": [
+    3.732188146307812,
+    -1.1934177523578828,
+    12
+   ],
+   "PLACE|8-15": [
+    7.115432128228121,
+    -0.5775682621215463,
+    19
+   ],
+   "every subset case|no shire 14": [
+    8.715157704258303,
+    0.9534423070519182,
+    80
+   ],
+   "every subset case|shire 14 in the mask": [
+    13.26530322693476,
+    5.638195632561413,
+    93
+   ],
+   "other subset|1": [
+    7.799198386482309,
+    2.2856598613190573,
+    11
+   ],
+   "other subset|16-31": [
+    6.059558737489411,
+    -1.1079295991268852,
+    15
+   ],
+   "other subset|4-7": [
+    5.983845775934001,
+    -3.1465221538264476,
+    4
+   ],
+   "other subset|8-15": [
+    4.489458637487914,
+    -2.542994477329441,
+    2
+   ]
+  },
+  "v32": {
+   "PLACE|1": [
+    13.586124259913621,
+    6.06693851717184,
+    29
+   ],
+   "PLACE|16-31": [
+    7.546542579446096,
+    -2.901409484906972,
+    24
+   ],
+   "PLACE|2-3": [
+    15.619424529726892,
+    9.488387796298795,
+    57
+   ],
+   "PLACE|4-7": [
+    3.4118275881132294,
+    -1.5414966922824374,
+    12
+   ],
+   "PLACE|8-15": [
+    7.546209745285702,
+    -0.5836061058682822,
+    19
+   ],
+   "every subset case|no shire 14": [
+    8.781129432739101,
+    0.9029119157616885,
+    80
+   ],
+   "every subset case|shire 14 in the mask": [
+    13.504254659540212,
+    5.702805712875409,
+    93
+   ],
+   "other subset|1": [
+    7.805828613727529,
+    2.187959758180821,
+    11
+   ],
+   "other subset|16-31": [
+    5.509573661198614,
+    -1.4117231380071045,
+    15
+   ],
+   "other subset|4-7": [
+    5.5588760522205005,
+    -2.995957285593115,
+    4
+   ],
+   "other subset|8-15": [
+    3.9985554567120296,
+    -2.9365069997613515,
+    2
+   ]
+  }
+ },
+ "v31": {
+  "E2 misses that are T1 misses": {
+   "also_T1_miss": 35,
+   "not_a_T1_miss": 5
+  },
+  "E4 misses that are T1 misses": {
+   "also_T1_miss": 46,
+   "not_a_T1_miss": 3
+  },
+  "T1 misses by held-out set": {
+   "HO-G": 3,
+   "HO-GATE": 2,
+   "HO-P1": 19,
+   "HO-P1card": 2,
+   "HO-P2": 3,
+   "HO-P34": 2,
+   "HO-S": 5,
+   "HO-TW": 1
+  },
+  "misses_by_rule_class_maske221": {
+   "E2|GATE|not MASKE221": 2,
+   "E2|PLACE|MASKE221": 35,
+   "E2|PLACE|not MASKE221": 2,
+   "E2|SHAPE|not MASKE221": 1,
+   "E4|GATE|not MASKE221": 2,
+   "E4|PLACE|MASKE221": 44,
+   "E4|PLACE|not MASKE221": 2,
+   "E4|SHAPE|not MASKE221": 1,
+   "T1|GATE|not MASKE221": 2,
+   "T1|PLACE|MASKE221": 44,
+   "T1|PLACE|not MASKE221": 1,
+   "T1|SHAPE|not MASKE221": 1,
+   "T2|EDGE|not MASKE221": 6,
+   "T2|L3|not MASKE221": 1,
+   "T2|PLACE|MASKE221": 34,
+   "T2|SHAPE|not MASKE221": 1
+  },
+  "part A post hoc on aifoundry2 card 0, FULL mask only": {
+   "E1": [
+    "PASS",
+    52,
+    52
+   ],
+   "E2": [
+    "PASS",
+    52,
+    52
+   ],
+   "E3": [
+    "PASS",
+    52,
+    52
+   ],
+   "E4": [
+    "PASS",
+    52,
+    52
+   ],
+   "T1": [
+    "PASS",
+    48,
+    48
+   ],
+   "T2": [
+    "FAIL",
+    41,
+    48
+   ],
+   "T3": [
+    "PASS",
+    48,
+    48
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, MASKE221 only": {
+   "E1": [
+    "PASS",
+    115,
+    117
+   ],
+   "E2": [
+    "FAIL",
+    82,
+    117
+   ],
+   "E3": [
+    "PASS",
+    116,
+    117
+   ],
+   "E4": [
+    "FAIL",
+    73,
+    117
+   ],
+   "T1": [
+    "FAIL",
+    75,
+    119
+   ],
+   "T2": [
+    "FAIL",
+    85,
+    119
+   ],
+   "T3": [
+    "FAIL",
+    75,
+    119
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, PLACE only": {
+   "E1": [
+    "PASS",
+    135,
+    137
+   ],
+   "E2": [
+    "FAIL",
+    100,
+    137
+   ],
+   "E3": [
+    "PASS",
+    136,
+    137
+   ],
+   "E4": [
+    "FAIL",
+    91,
+    137
+   ],
+   "T1": [
+    "FAIL",
+    94,
+    139
+   ],
+   "T2": [
+    "FAIL",
+    105,
+    139
+   ],
+   "T3": [
+    "FAIL",
+    94,
+    139
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, SUB masks only": {
+   "E1": [
+    "PASS",
+    165,
+    167
+   ],
+   "E2": [
+    "FAIL",
+    127,
+    167
+   ],
+   "E3": [
+    "PASS",
+    166,
+    167
+   ],
+   "E4": [
+    "FAIL",
+    118,
+    167
+   ],
+   "T1": [
+    "FAIL",
+    122,
+    170
+   ],
+   "T2": [
+    "FAIL",
+    135,
+    170
+   ],
+   "T3": [
+    "FAIL",
+    122,
+    170
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, outside MASKE221": {
+   "E1": [
+    "PASS",
+    102,
+    102
+   ],
+   "E2": [
+    "PASS",
+    97,
+    102
+   ],
+   "E3": [
+    "PASS",
+    102,
+    102
+   ],
+   "E4": [
+    "PASS",
+    97,
+    102
+   ],
+   "T1": [
+    "PASS",
+    95,
+    99
+   ],
+   "T2": [
+    "PASS",
+    91,
+    99
+   ],
+   "T3": [
+    "PASS",
+    95,
+    99
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, outside PLACE": {
+   "E1": [
+    "PASS",
+    82,
+    82
+   ],
+   "E2": [
+    "PASS",
+    79,
+    82
+   ],
+   "E3": [
+    "PASS",
+    82,
+    82
+   ],
+   "E4": [
+    "PASS",
+    79,
+    82
+   ],
+   "T1": [
+    "PASS",
+    76,
+    79
+   ],
+   "T2": [
+    "FAIL",
+    71,
+    79
+   ],
+   "T3": [
+    "PASS",
+    76,
+    79
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, subset masks with shire 14": {
+   "E1": [
+    "PASS",
+    88,
+    89
+   ],
+   "E2": [
+    "FAIL",
+    64,
+    89
+   ],
+   "E3": [
+    "PASS",
+    88,
+    89
+   ],
+   "E4": [
+    "FAIL",
+    57,
+    89
+   ],
+   "T1": [
+    "FAIL",
+    60,
+    91
+   ],
+   "T2": [
+    "FAIL",
+    65,
+    91
+   ],
+   "T3": [
+    "FAIL",
+    60,
+    91
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, subset masks without shire 14": {
+   "E1": [
+    "PASS",
+    77,
+    78
+   ],
+   "E2": [
+    "FAIL",
+    63,
+    78
+   ],
+   "E3": [
+    "PASS",
+    78,
+    78
+   ],
+   "E4": [
+    "FAIL",
+    61,
+    78
+   ],
+   "T1": [
+    "FAIL",
+    62,
+    79
+   ],
+   "T2": [
+    "FAIL",
+    70,
+    79
+   ],
+   "T3": [
+    "FAIL",
+    62,
+    79
+   ]
+  },
+  "worst 20 cases by |T1|": [
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x4000",
+    "class": "PLACE",
+    "e_wall_pct": 43.6543189209259,
+    "ho_sets": "",
+    "n_shires": "1"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x4010",
+    "class": "PLACE",
+    "e_wall_pct": 40.03787002357371,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x4002",
+    "class": "PLACE",
+    "e_wall_pct": 38.73360484489356,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x4004",
+    "class": "PLACE",
+    "e_wall_pct": 35.73457299247844,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0xa",
+    "class": "PLACE",
+    "e_wall_pct": 35.72175782057241,
+    "ho_sets": "HO-P2",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x10x10|fp32|zeros|0x4000",
+    "class": "PLACE",
+    "e_wall_pct": 27.27263367490218,
+    "ho_sets": "HO-S",
+    "n_shires": "1"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x10x10|fp32|zeros|0x20000",
+    "class": "SHAPE",
+    "e_wall_pct": 25.38260629956419,
+    "ho_sets": "HO-S",
+    "n_shires": "1"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x10x10|fp32|zeros|0x4010",
+    "class": "PLACE",
+    "e_wall_pct": 25.320970351319705,
+    "ho_sets": "HO-S",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x10x10|fp32|zeros|0x4002",
+    "class": "PLACE",
+    "e_wall_pct": 25.306293430137327,
+    "ho_sets": "HO-S",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL4x6x2|fp32|zeros|0x4000",
+    "class": "PLACE",
+    "e_wall_pct": 21.651456515442447,
+    "ho_sets": "",
+    "n_shires": "1"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL2x6x10|fp32|zeros|0x4000",
+    "class": "PLACE",
+    "e_wall_pct": 21.512097221636484,
+    "ho_sets": "",
+    "n_shires": "1"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL2x6x10|fp32|zeros|0x4004",
+    "class": "PLACE",
+    "e_wall_pct": 21.446453983199852,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL2x6x10|fp32|zeros|0x4010",
+    "class": "PLACE",
+    "e_wall_pct": 19.479085400479246,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL2x6x10|fp32|random|0x4010",
+    "class": "PLACE",
+    "e_wall_pct": 19.3377767443939,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL2x6x10|fp32|zeros|0x4002",
+    "class": "PLACE",
+    "e_wall_pct": 19.077451468678742,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL2x6x10|fp32|random|0x4002",
+    "class": "PLACE",
+    "e_wall_pct": 19.065842190637582,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL2x6x10|fp32|zeros|0xe",
+    "class": "PLACE",
+    "e_wall_pct": 18.999110783214192,
+    "ho_sets": "HO-P34",
+    "n_shires": "3"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL2x6x10|fp32|zeros|0xa",
+    "class": "PLACE",
+    "e_wall_pct": 18.976373730679686,
+    "ho_sets": "HO-P2",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x10x10|fp32|zeros|0xeeeeeeee",
+    "class": "PLACE",
+    "e_wall_pct": -18.519170038004816,
+    "ho_sets": "HO-S",
+    "n_shires": "24"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x4008",
+    "class": "PLACE",
+    "e_wall_pct": 17.910902613802815,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   }
+  ]
+ },
+ "v32": {
+  "E2 misses that are T1 misses": {
+   "also_T1_miss": 25,
+   "not_a_T1_miss": 9
+  },
+  "E4 misses that are T1 misses": {
+   "also_T1_miss": 43,
+   "not_a_T1_miss": 4
+  },
+  "T1 misses by held-out set": {
+   "HO-Ccard": 1,
+   "HO-G": 2,
+   "HO-GATE": 2,
+   "HO-P1": 19,
+   "HO-P1card": 1,
+   "HO-P2": 3,
+   "HO-P34": 2,
+   "HO-S": 5,
+   "HO-TW": 1
+  },
+  "misses_by_rule_class_maske221": {
+   "E2|GATE|not MASKE221": 3,
+   "E2|PLACE|MASKE221": 27,
+   "E2|PLACE|not MASKE221": 3,
+   "E2|SHAPE|not MASKE221": 1,
+   "E4|GATE|not MASKE221": 2,
+   "E4|PLACE|MASKE221": 41,
+   "E4|PLACE|not MASKE221": 3,
+   "E4|SHAPE|not MASKE221": 1,
+   "T1|GATE|not MASKE221": 2,
+   "T1|PLACE|MASKE221": 42,
+   "T1|PLACE|not MASKE221": 3,
+   "T1|SHAPE|not MASKE221": 1,
+   "T2|EDGE|not MASKE221": 4,
+   "T2|L3|not MASKE221": 1,
+   "T2|PLACE|MASKE221": 34,
+   "T2|SHAPE|not MASKE221": 1
+  },
+  "part A post hoc on aifoundry2 card 0, FULL mask only": {
+   "E1": [
+    "PASS",
+    52,
+    52
+   ],
+   "E2": [
+    "PASS",
+    52,
+    52
+   ],
+   "E3": [
+    "PASS",
+    52,
+    52
+   ],
+   "E4": [
+    "PASS",
+    52,
+    52
+   ],
+   "T1": [
+    "PASS",
+    48,
+    48
+   ],
+   "T2": [
+    "FAIL",
+    43,
+    48
+   ],
+   "T3": [
+    "PASS",
+    48,
+    48
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, MASKE221 only": {
+   "E1": [
+    "PASS",
+    112,
+    117
+   ],
+   "E2": [
+    "FAIL",
+    90,
+    117
+   ],
+   "E3": [
+    "PASS",
+    116,
+    117
+   ],
+   "E4": [
+    "FAIL",
+    76,
+    117
+   ],
+   "T1": [
+    "FAIL",
+    77,
+    119
+   ],
+   "T2": [
+    "FAIL",
+    85,
+    119
+   ],
+   "T3": [
+    "FAIL",
+    77,
+    119
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, PLACE only": {
+   "E1": [
+    "PASS",
+    131,
+    137
+   ],
+   "E2": [
+    "FAIL",
+    107,
+    137
+   ],
+   "E3": [
+    "PASS",
+    136,
+    137
+   ],
+   "E4": [
+    "FAIL",
+    93,
+    137
+   ],
+   "T1": [
+    "FAIL",
+    94,
+    139
+   ],
+   "T2": [
+    "FAIL",
+    105,
+    139
+   ],
+   "T3": [
+    "FAIL",
+    94,
+    139
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, SUB masks only": {
+   "E1": [
+    "PASS",
+    161,
+    167
+   ],
+   "E2": [
+    "FAIL",
+    133,
+    167
+   ],
+   "E3": [
+    "PASS",
+    166,
+    167
+   ],
+   "E4": [
+    "FAIL",
+    120,
+    167
+   ],
+   "T1": [
+    "FAIL",
+    122,
+    170
+   ],
+   "T2": [
+    "FAIL",
+    135,
+    170
+   ],
+   "T3": [
+    "FAIL",
+    122,
+    170
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, outside MASKE221": {
+   "E1": [
+    "PASS",
+    101,
+    102
+   ],
+   "E2": [
+    "PASS",
+    95,
+    102
+   ],
+   "E3": [
+    "PASS",
+    102,
+    102
+   ],
+   "E4": [
+    "PASS",
+    96,
+    102
+   ],
+   "T1": [
+    "PASS",
+    93,
+    99
+   ],
+   "T2": [
+    "PASS",
+    93,
+    99
+   ],
+   "T3": [
+    "PASS",
+    93,
+    99
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, outside PLACE": {
+   "E1": [
+    "PASS",
+    82,
+    82
+   ],
+   "E2": [
+    "PASS",
+    78,
+    82
+   ],
+   "E3": [
+    "PASS",
+    82,
+    82
+   ],
+   "E4": [
+    "PASS",
+    79,
+    82
+   ],
+   "T1": [
+    "PASS",
+    76,
+    79
+   ],
+   "T2": [
+    "PASS",
+    73,
+    79
+   ],
+   "T3": [
+    "PASS",
+    76,
+    79
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, subset masks with shire 14": {
+   "E1": [
+    "PASS",
+    86,
+    89
+   ],
+   "E2": [
+    "FAIL",
+    69,
+    89
+   ],
+   "E3": [
+    "PASS",
+    88,
+    89
+   ],
+   "E4": [
+    "FAIL",
+    57,
+    89
+   ],
+   "T1": [
+    "FAIL",
+    60,
+    91
+   ],
+   "T2": [
+    "FAIL",
+    65,
+    91
+   ],
+   "T3": [
+    "FAIL",
+    60,
+    91
+   ]
+  },
+  "part A post hoc on aifoundry2 card 0, subset masks without shire 14": {
+   "E1": [
+    "PASS",
+    75,
+    78
+   ],
+   "E2": [
+    "FAIL",
+    64,
+    78
+   ],
+   "E3": [
+    "PASS",
+    78,
+    78
+   ],
+   "E4": [
+    "FAIL",
+    63,
+    78
+   ],
+   "T1": [
+    "FAIL",
+    62,
+    79
+   ],
+   "T2": [
+    "FAIL",
+    70,
+    79
+   ],
+   "T3": [
+    "FAIL",
+    62,
+    79
+   ]
+  },
+  "worst 20 cases by |T1|": [
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x4000",
+    "class": "PLACE",
+    "e_wall_pct": 45.66698974477574,
+    "ho_sets": "",
+    "n_shires": "1"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x4010",
+    "class": "PLACE",
+    "e_wall_pct": 41.977832847418675,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x4002",
+    "class": "PLACE",
+    "e_wall_pct": 40.655493997815626,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x4004",
+    "class": "PLACE",
+    "e_wall_pct": 37.61491415657687,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0xa",
+    "class": "PLACE",
+    "e_wall_pct": 37.60187800949826,
+    "ho_sets": "HO-P2",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x10x10|fp32|zeros|0x4000",
+    "class": "PLACE",
+    "e_wall_pct": 27.247763458596342,
+    "ho_sets": "HO-S",
+    "n_shires": "1"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x10x10|fp32|zeros|0x20000",
+    "class": "SHAPE",
+    "e_wall_pct": 25.3583669247432,
+    "ho_sets": "HO-S",
+    "n_shires": "1"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x10x10|fp32|zeros|0x4010",
+    "class": "PLACE",
+    "e_wall_pct": 25.28023634211971,
+    "ho_sets": "HO-S",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x10x10|fp32|zeros|0x4002",
+    "class": "PLACE",
+    "e_wall_pct": 25.265703271883886,
+    "ho_sets": "HO-S",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL4x6x2|fp32|zeros|0x4000",
+    "class": "PLACE",
+    "e_wall_pct": 22.446226566336925,
+    "ho_sets": "",
+    "n_shires": "1"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL2x6x10|fp32|zeros|0x4000",
+    "class": "PLACE",
+    "e_wall_pct": 19.972609857879174,
+    "ho_sets": "",
+    "n_shires": "1"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL2x6x10|fp32|zeros|0x4004",
+    "class": "PLACE",
+    "e_wall_pct": 19.89071186496393,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x4008",
+    "class": "PLACE",
+    "e_wall_pct": 19.544799314671014,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0x1c",
+    "class": "PLACE",
+    "e_wall_pct": 19.19494643406128,
+    "ho_sets": "HO-P34",
+    "n_shires": "3"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL1x10x10|fp32|zeros|0xeeeeeeee",
+    "class": "PLACE",
+    "e_wall_pct": -18.76727069808739,
+    "ho_sets": "HO-S",
+    "n_shires": "24"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL3x4x6|fp32|zeros|0xff",
+    "class": "PLACE",
+    "e_wall_pct": 18.544039457825768,
+    "ho_sets": "",
+    "n_shires": "8"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL4x6x2|fp32|zeros|0x4010",
+    "class": "PLACE",
+    "e_wall_pct": 18.23262839948947,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL4x6x2|fp32|zeros|0x400",
+    "class": "PLACE",
+    "e_wall_pct": 17.976476366286185,
+    "ho_sets": "",
+    "n_shires": "1"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL2x6x10|fp32|zeros|0x4010",
+    "class": "PLACE",
+    "e_wall_pct": 17.94866775259414,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   },
+   {
+    "case": "aifoundry2 card 0|gemmL2x6x10|fp32|random|0x4010",
+    "class": "PLACE",
+    "e_wall_pct": 17.809254553661845,
+    "ho_sets": "HO-P1",
+    "n_shires": "2"
+   }
+  ]
+ },
+ "what": "blind-e223 step 3p: post hoc readings (REPORTED, deciding nothing)"
+}

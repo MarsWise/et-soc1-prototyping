@@ -1,0 +1,9 @@
+# blind-e223 step 2: THE MEASURED-CONDITIONS FORECASTS, hashed Sat 21 Nov 2026 07:35:39 PST before any E223 measurement field is read
+ad82de4f699ef794885842d770b847eb768d5c2ee1d45ac3c70af109463bf4e8  forecasts-blind-e223.csv
+1ac385e460646a4e7e91b419f6a70a55fc5f88c0a0971fa6166050545616c79d  forecasts-blind-e223.json
+956a76daaad0e51c6b7113898c81adec07c29d9c90b2872903e5655d7225f85a  work/step2/conditions-e223.json
+d1ef999ad8b543f5b11339d8c469e8d2183c5d0767eea3dd623925b076ebca70  work/step2/fc-measured-decl.json
+d78721a2b6dd573cf410eb7623921e5530882c169261b70c1897e2853b80265b  work/step2/fc-measured-amend.json
+68eeaf282a2aa13f4edff6a18aab4c17f9a7d960d4c342ac2184f60ba14938d8  work/step2/nominal-check-decl.json
+6871d147f65f35e33d0b9cc950b5509408a180abb6286c6d428ec164af984d55  work/step2/nominal-check-amend.json
+6325185664580883863f286d5731df430b2379cb5d50d0cf9a50244ed5c40ed0  work/step2/decl-rerun-compare.json

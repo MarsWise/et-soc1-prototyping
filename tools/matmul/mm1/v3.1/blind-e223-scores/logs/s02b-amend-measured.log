@@ -1,0 +1,6 @@
+Sat 21 Nov 2026 07:33:18 PST step 2b-amend forecasts (amendment 1's three columns, each run's measured conditions): slot job start; load 2.17
+measured conditions: runs 268 counts {"mesh in scope": 185, "ceiling in scope": 164, "AF4 + mesh = mesh (wall, W)": 268}
+checks {"worst_relative": {"mesh base vs MM1-v3.2": 1.1102230246251565e-16, "AF4 + mesh vs mesh": 0.0}, "mesh_features_remade_from_the_frozen_walk": {"configs": ["gemmL1x12x8|0x400", "gemmL1x12x8|0x4000", "gemmL1x12x8|0x77777777", "gemmL1x12x8|0xff", "gemmL1x12x8|0xffff"], "fields_compared": 70, "differ": 0}, "mesh_cache_frozen_configs": 600, "mesh_configs_made_by_the_frozen_walk": 119, "ceiling_selftest": {"rc": 0, "stdout": "SELFTEST mask-ceiling predictor: 20 of 20 training configurations re-made from code: features bit-equal, ln factor within 1e-12 of the frozen fit (largest difference 4.2e-17)"}, "mesh_time_many_s": 21.11, "ceiling_run_s": 19.86, "factors_ceiling_sha256": "d22aeffbbb8065da4bf4264f0356b457bce7f18ce3eed03d6b4e667277988a1a"}
+d78721a2b6dd573cf410eb7623921e5530882c169261b70c1897e2853b80265b work/step2/fc-measured-amend.json
+seconds 66.3
+Sat 21 Nov 2026 07:34:24 PST step 2b-amend forecasts (amendment 1's three columns, each run's measured conditions): slot job end rc 0; load 1.79

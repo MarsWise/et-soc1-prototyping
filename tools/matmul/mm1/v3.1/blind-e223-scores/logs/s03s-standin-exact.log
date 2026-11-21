@@ -1,0 +1,4 @@
+Sat 21 Nov 2026 07:41:41 PST step 3s stand-in exact: slot job start; load 0.36
+{"name": "exact", "capped": 0, "queue_rc_1": 0, "check_mismatch": 0, "p_mean_0": 0, "left_out_of_its_file": 0}
+stand-in exact written to work/standin/exact sessions 3
+Sat 21 Nov 2026 07:41:41 PST step 3s stand-in exact: slot job end rc 0; load 0.36

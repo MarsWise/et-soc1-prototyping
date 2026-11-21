@@ -1,0 +1,125 @@
+{
+ "caller": "OUT/amend-e223/scripts/s03_forecast.py ce311758",
+ "caller_import_record": {
+  "amendment_sha256": {
+   "DECLARED-blind-e223-amendment-1.json": "5f5f69bfd6f838ccd380b5cd4e6a5781fffff4a1132e25e2f93c53daadb7151f",
+   "DECLARED-blind-e223-amendment-1.md": "2c204ce441405dc7305a1c25421be51b099d2cb01a3f2c030ed9e936123f788f"
+  },
+  "candidates": {
+   "MM1-v3.2 + AF4 + mesh": {
+    "maker": "compose_af4.composed(specs, mesh) (mask-mesh README section 6), no refit"
+   },
+   "MM1-v3.2 + mask-ceiling": {
+    "label": "reference, REPORTED; never a model candidate",
+    "maker": "mask_ceiling.py --points --out (mask-ceiling README section 7)"
+   },
+   "MM1-v3.2 + mesh": {
+    "constants": {
+     "a_hop": 0.8265683148782694,
+     "a_set": 0.7377811362331885
+    },
+    "maker": "mesh_term.Model.time_many (mask-mesh README section 6)",
+    "variant": "laggard"
+   }
+  },
+  "frozen_files_checked": {
+   "compose_af4.py": "04c28b969714d2b4a0e734f7a343383fc72708bb7ba7cedb5e9310723c7f2a47",
+   "decl_json_fc": "aeb174a7ea93a73b0baeac3d404fe57013694118dfb39e2963fe1fc388aa424f",
+   "f01_features.py": "fd9e8df17b3e8b42d842090e68f78621117f706bdd60cf751160dcebd7ae3e18",
+   "features-mesh.json": "76ffbf216950818b9be9779967e45345c601160f1774d588f574add75582dff1",
+   "mask_ceiling.py": "3674c568c34891f7b8ceedccf36fa5e6a4ba9d5c18669504e5aaef2f9af806f1",
+   "mesh_l3.py": "fb591e1ed6a048b954bc4c007365cb765368f2eab26cbae79bd733a35d0274b1",
+   "mesh_term.py": "c8ee1ea9f044d1919712b081a32331f3f5080e043b35042432943124cb2366ac",
+   "mm1_v32.py": "e9a1ced7aa2fe50c66f9a1c389cb6c0064979be1d5f149a299f7a82e54ba2d5f",
+   "mm1_v32_params.json": "c991de169b056e1e700a41738b8be0be14b107ef4c9494a7ac0e0f37fc603eab",
+   "params-mask-ceiling.json": "f991b63787a4b3990328a8d1f232413f3b91ae0005df011d8a3a9c03c2fbe1d8",
+   "params-mesh.json": "b4e3ff8e3fd07e1e76761e82a9d48428b0ad17f31d7c83d4c69ef433cb11293f",
+   "r_common.py": "4a43e05482775f1599c2e05b39ba20d04c9d1b7eb3c0c4fa11d1b3adbb1771ce",
+   "rf_core.py": "5f92ba5af3d2f3fde39e5d2e9bba493ace193611ee983a62a7315fbb72523c97",
+   "runs-listed": "ed4595b10697daa0d1923d3fcaca2a04b295e6ccdd0dc2e87e5f77448330004d"
+  },
+  "sha256sum_c": {
+   "v3.1": 64,
+   "v3.2": 58,
+   "v3.3-cands/gemmlnc-af4": 43,
+   "v3.4-cands/mask-ceiling": 39,
+   "v3.4-cands/mesh": 51
+  }
+ },
+ "nominal_check": {
+  "VERDICT": "SAME PROCEDURE: the imported caller re-makes the frozen amendment nominal forecasts bit for bit",
+  "cases": 695,
+  "checks": {
+   "ceiling_run_s": 21.78,
+   "ceiling_selftest": {
+    "rc": 0,
+    "stdout": "SELFTEST mask-ceiling predictor: 20 of 20 training configurations re-made from code: features bit-equal, ln factor within 1e-12 of the frozen fit (largest difference 4.2e-17)"
+   },
+   "factors_ceiling_sha256": "f6eb0b223ae2049f9cb73e91e92c5b6f24d5f26382b4910f9650ddd4d47e9f15",
+   "mesh_cache_frozen_configs": 600,
+   "mesh_configs_made_by_the_frozen_walk": 119,
+   "mesh_features_remade_from_the_frozen_walk": {
+    "configs": [
+     "gemmL1x12x8|0x400",
+     "gemmL1x12x8|0x4000",
+     "gemmL1x12x8|0x77777777",
+     "gemmL1x12x8|0xff",
+     "gemmL1x12x8|0xffff"
+    ],
+    "differ": 0,
+    "fields_compared": 70
+   },
+   "mesh_time_many_s": 20.7,
+   "worst_relative": {
+    "AF4 + mesh vs mesh": 0.0,
+    "MM1-v3.2 vs declaration": 0.0,
+    "mesh base vs MM1-v3.2": 2.220446049250313e-16
+   }
+  },
+  "checks_frozen": {
+   "ceiling_run_s": 22.61,
+   "ceiling_selftest": {
+    "rc": 0,
+    "stdout": "SELFTEST mask-ceiling predictor: 20 of 20 training configurations re-made from code: features bit-equal, ln factor within 1e-12 of the frozen fit (largest difference 4.2e-17)"
+   },
+   "factors_ceiling_sha256": "f6eb0b223ae2049f9cb73e91e92c5b6f24d5f26382b4910f9650ddd4d47e9f15",
+   "mesh_cache_frozen_configs": 600,
+   "mesh_configs_made_by_the_frozen_walk": 119,
+   "mesh_features_remade_from_the_frozen_walk": {
+    "configs": [
+     "gemmL1x12x8|0x400",
+     "gemmL1x12x8|0x4000",
+     "gemmL1x12x8|0x77777777",
+     "gemmL1x12x8|0xff",
+     "gemmL1x12x8|0xffff"
+    ],
+    "differ": 0,
+    "fields_compared": 70
+   },
+   "mesh_time_many_s": 24.29,
+   "worst_relative": {
+    "AF4 + mesh vs mesh": 0.0,
+    "MM1-v3.2 vs declaration": 0.0,
+    "mesh base vs MM1-v3.2": 2.220446049250313e-16
+   }
+  },
+  "factors_ceiling_sha256_equal_frozen": true,
+  "mesh_configs_made_equal_frozen": true,
+  "vs_fc-amend1.json": {
+   "differ": 0,
+   "fields": 45175,
+   "first": []
+  },
+  "vs_forecasts-nominal-e223-amend1.json": {
+   "differ": 0,
+   "fields": 45175,
+   "first": []
+  }
+ },
+ "nominal_selfcheck": true,
+ "numpy": "1.26.4",
+ "python": "3.12.3",
+ "started_pst": "Sat 21 Nov 2026 07:31:57 PST",
+ "tmpdir_for_the_ceiling": "<WF>/out/blind-e223/work/tmp",
+ "what": "blind-e223 step 2b-amend: amendment 1's three columns by its caller, imported unchanged, at the declared NOMINAL conditions (self-check)"
+}

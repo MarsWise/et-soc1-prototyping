@@ -1,0 +1,66 @@
+Sat 21 Nov 2026 07:41:41 PST step 3t scorer on the stand-in exact: slot job start; load 0.36
+d46e8093ed313abc400fd0151ec0f8547a0cb813c4a54c2c420c93cb88acc4d9 work/step3-standin-exact/scores-blind-e223.json
+8afa40867f39bbd3a9c6ec62ec9e646295b911736ba7bb98c26ae803e2ea383e work/step3-standin-exact/scores-blind-e223.txt
+4232fa2a27c73e626315edb6bf8cdcc05d3c4a5f985a548db08fbeb48d5b437c work/step3-standin-exact/scores-blind-e223-cases.csv
+51210ef4d12665a7f8351e0936016b3bf98845829f9091af8bc05255ebc5bd0e work/step3-standin-exact/scores-blind-e223-runs.csv
+blind-e223 (Q239): MM1's frozen models scored on E223 as decl-e223 declared, with dated amendment 1. Read Sat 21 Nov 2026 07:41:41 PST; label BLIND (every committed session: its first datum after both freeze posts).
+SCOPE: committed sessions ['a2c0-S1', 'a2c0-S2', 'a2c0-S3'] (268 of 803 listed runs; 232 of 695 cases); NO DATA (not committed): ['a1c0-S1', 'a1c0-S2', 'a1c0-S3', 'a1c1-S1', 'a1c1-S2', 'a1c1-S3']; cards with no session: ['aifoundry1 card 1', 'aifoundry1 card 0'].
+Freeze post (declaration) #16.1.1.1: record 2026-11-21 02:23:46 PST, the post's own time 2026-11-21 02:23:46.349 PST; the later used: 2026-11-21 02:23:46.349 (FROZEN.txt 2026-11-21 02:22:09).
+Freeze post (amendment 1) #16.1.1.1.1: record 2026-11-21 02:40:33 PST, the post's own time 2026-11-21 02:40:33.134 PST; the later used: 2026-11-21 02:40:33.134 (FROZEN.txt 2026-11-21 02:39:02).
+  a2c0-S1 (1795258235-a2c0-S1): declaration BLIND, amendment columns BLIND; claim #16.2 2026-11-21 02:50:32, T0 2026-11-21 02:50:35, first card command 2026-11-21 02:50:39.000 (README STAND-IN (no README)), 26.88 min after the declaration's post and 10.1 after the amendment's; release #16.2.1 2026-11-21 03:30:22
+  a2c0-S2 (1795260635-a2c0-S2): declaration BLIND, amendment columns BLIND; claim #16.3 2026-11-21 03:30:34, T0 2026-11-21 03:30:35, first card command 2026-11-21 03:30:39.000 (README STAND-IN (no README)), 66.88 min after the declaration's post and 50.1 after the amendment's; release #16.3.1 2026-11-21 04:08:17
+  a2c0-S3 (1795262908-a2c0-S3): declaration BLIND, amendment columns BLIND; claim #16.4 2026-11-21 04:08:28, T0 2026-11-21 04:08:28, first card command 2026-11-21 04:08:32.000 (README STAND-IN (no README)), 104.76 min after the declaration's post and 87.98 after the amendment's; release #16.4.1 2026-11-21 04:45:09
+Loader check (MM1-v3.1's data_v31.mms_runs_all on the same bytes): {"card_diffs": 0, "runs_loader_listed": 268, "runs_loader_not_listed": 0, "runs_mine_loader_form_ok": 268, "field_diffs": 0, "energy_flag_diffs": 0, "equal": true, "queue_condition": {"queue ok": 268}, "runs_time_ok_all": 268, "runs_energy_ok_all": 268, "runs_capped": 0, "runs_absent": 0, "runs_loader_form_but_queue_not_ok": 0}
+VERDICT PASS | part A (MM1-v3.2) PASS fails [] passes 7 | part S NOT APPLICABLE (no operand-pattern arm)
+counts {"runs": 268, "time_ok": 268, "energy_ok": 268, "capped": 0, "absent": 0, "cases": 232, "cases_listed": 695, "cases_without_committed_data": 463, "cases_with_time": 232, "cases_with_energy": 232, "watts_cases": 0, "f_cond_equal_all": true, "no_twin_time_cases_v32": 218, "no_twin_energy_cases_v32": 222, "subset_cases": 173, "place_cases": 141, "maske221_cases": 119, "l3s_cases": 59, "cases_by_card": {"aifoundry2 card 0": 232}}
+part A MM1-v3.2: PASS fails []
+part A MM1-v3.3 (REPORTED): PASS fails []
+part A MM1-v3.1 (REPORTED): PASS fails []
+part A MM1-v3 (REPORTED): PASS fails []
+part A MM1-v2 (REPORTED): FAIL fails ['aifoundry2 card 0 T1', 'aifoundry2 card 0 T2', 'aifoundry2 card 0 T3', 'aifoundry2 card 0 E4']
+part A MM1-v3.2 + posimb (REPORTED): PASS fails []
+part A MM1-v3.2 + L3S (REPORTED): PASS fails []
+part A MM1-v3.2 + posimb + AF4 (REPORTED): PASS fails []
+part A MM1-v3.2 + posimb + L3S (REPORTED): PASS fails []
+part A MM1-v3.2 + AF4 + L3S (REPORTED): PASS fails []
+part A MM1-v3.2 + all three (REPORTED): PASS fails []
+part A MM1-v3.2 + posimb-mask (REPORTED): FAIL fails ['aifoundry2 card 0 T1', 'aifoundry2 card 0 T3', 'aifoundry2 card 0 E4']
+part A MM1-v3.2 + AF4 + posimb-mask (REPORTED): FAIL fails ['aifoundry2 card 0 T1', 'aifoundry2 card 0 T3', 'aifoundry2 card 0 E4']
+part A MM1-v2 (V_mv None, as coded) (REPORTED): FAIL fails ['aifoundry2 card 0 T1', 'aifoundry2 card 0 T2', 'aifoundry2 card 0 T3', 'aifoundry2 card 0 E4']
+part A MM1-v3.2 + mesh (REPORTED): FAIL fails ['aifoundry2 card 0 T1', 'aifoundry2 card 0 T3', 'aifoundry2 card 0 E4']
+part A MM1-v3.2 + AF4 + mesh (REPORTED): FAIL fails ['aifoundry2 card 0 T1', 'aifoundry2 card 0 T3', 'aifoundry2 card 0 E4']
+part A MM1-v3.2 + mask-ceiling (REPORTED): PASS fails []
+  part A cells MM1-v3.2 aifoundry1 card 1: T1 NO DATA 0/0, T2 NO DATA 0/0, T3 NO DATA 0/0, E1 NO DATA 0/0, E2 NO DATA 0/0, E3 NO DATA 0/0, E4 NO DATA 0/0
+  part A cells MM1-v3.2 aifoundry1 card 0: T1 NO DATA 0/0, T2 NO DATA 0/0, T3 NO DATA 0/0, E1 NO DATA 0/0, E2 NO DATA 0/0, E3 NO DATA 0/0, E4 NO DATA 0/0
+  part A cells MM1-v3.2 aifoundry2 card 0: T1 PASS 218/218, T2 PASS 218/218, T3 PASS 218/218, E1 PASS 222/222, E2 PASS 222/222, E3 PASS 222/222, E4 PASS 222/222
+  part A cells MM1-v3.1 aifoundry1 card 1: T1 NO DATA 0/0, T2 NO DATA 0/0, T3 NO DATA 0/0, E1 NO DATA 0/0, E2 NO DATA 0/0, E3 NO DATA 0/0, E4 NO DATA 0/0
+  part A cells MM1-v3.1 aifoundry1 card 0: T1 NO DATA 0/0, T2 NO DATA 0/0, T3 NO DATA 0/0, E1 NO DATA 0/0, E2 NO DATA 0/0, E3 NO DATA 0/0, E4 NO DATA 0/0
+  part A cells MM1-v3.1 aifoundry2 card 0: T1 PASS 218/218, T2 PASS 218/218, T3 PASS 218/218, E1 PASS 222/222, E2 PASS 222/222, E3 PASS 222/222, E4 PASS 222/222
+  part A cells MM1-v3.2 + posimb-mask aifoundry1 card 1: T1 NO DATA 0/0, T2 NO DATA 0/0, T3 NO DATA 0/0, E1 NO DATA 0/0, E2 NO DATA 0/0, E3 NO DATA 0/0, E4 NO DATA 0/0
+  part A cells MM1-v3.2 + posimb-mask aifoundry1 card 0: T1 NO DATA 0/0, T2 NO DATA 0/0, T3 NO DATA 0/0, E1 NO DATA 0/0, E2 NO DATA 0/0, E3 NO DATA 0/0, E4 NO DATA 0/0
+  part A cells MM1-v3.2 + posimb-mask aifoundry2 card 0: T1 FAIL 139/193, T2 PASS 191/193, T3 FAIL 139/193, E1 PASS 198/198, E2 PASS 196/198, E3 PASS 198/198, E4 FAIL 151/198
+  part A cells MM1-v3.2 + mesh aifoundry1 card 1: T1 NO DATA 0/0, T2 NO DATA 0/0, T3 NO DATA 0/0, E1 NO DATA 0/0, E2 NO DATA 0/0, E3 NO DATA 0/0, E4 NO DATA 0/0
+  part A cells MM1-v3.2 + mesh aifoundry1 card 0: T1 NO DATA 0/0, T2 NO DATA 0/0, T3 NO DATA 0/0, E1 NO DATA 0/0, E2 NO DATA 0/0, E3 NO DATA 0/0, E4 NO DATA 0/0
+  part A cells MM1-v3.2 + mesh aifoundry2 card 0: T1 FAIL 161/193, T2 PASS 182/193, T3 FAIL 161/193, E1 PASS 198/198, E2 PASS 189/198, E3 PASS 198/198, E4 FAIL 166/198
+  part A cells MM1-v3.2 + mask-ceiling aifoundry1 card 1: T1 NO DATA 0/0, T2 NO DATA 0/0, T3 NO DATA 0/0, E1 NO DATA 0/0, E2 NO DATA 0/0, E3 NO DATA 0/0, E4 NO DATA 0/0
+  part A cells MM1-v3.2 + mask-ceiling aifoundry1 card 0: T1 NO DATA 0/0, T2 NO DATA 0/0, T3 NO DATA 0/0, E1 NO DATA 0/0, E2 NO DATA 0/0, E3 NO DATA 0/0, E4 NO DATA 0/0
+  part A cells MM1-v3.2 + mask-ceiling aifoundry2 card 0: T1 PASS 184/193, T2 PASS 193/193, T3 PASS 184/193, E1 PASS 198/198, E2 PASS 197/198, E3 PASS 198/198, E4 PASS 189/198
+MM1-v3.2 no twin, pooled: wall 0.00% (0.00) n218 | mean 0.00% (0.00) n218 | sec 0.00% (0.00) n218 | E1 0.00% (0.00) n222 | E2 0.00% (0.00) n222 | E3 0.00% (0.00) n222 | E4 0.00% (0.00) n222
+MM1-v3.3 no twin, pooled: wall 0.00% (0.00) n218 | mean 0.00% (0.00) n218 | sec 0.00% (0.00) n218 | E1 0.00% (0.00) n222 | E2 0.00% (0.00) n222 | E3 0.00% (0.00) n222 | E4 0.00% (0.00) n222
+MM1-v3.1 no twin, pooled: wall 0.90% (-0.06) n218 | mean 0.90% (-0.06) n218 | sec 0.90% (-0.06) n218 | E1 2.57% (1.97) n222 | E2 2.66% (1.95) n222 | E3 0.46% (0.34) n222 | E4 0.97% (0.30) n222
+MM1-v3 no twin, pooled: wall 0.66% (-0.13) n218 | mean 0.66% (-0.13) n218 | sec 0.66% (-0.13) n218 | E1 1.93% (1.31) n222 | E2 1.88% (1.20) n222 | E3 0.38% (0.20) n222 | E4 0.65% (0.09) n222
+MM1-v2 no twin, pooled: wall 9.73% (-7.14) n226 | mean 9.73% (-7.14) n226 | sec 9.73% (-7.14) n226 | E1 7.24% (6.47) n227 | E2 5.96% (-0.27) n227 | E3 1.71% (1.45) n227 | E4 8.55% (-5.48) n227
+MM1-v3.2 + posimb no twin, pooled: wall 0.67% (0.11) n218 | mean 0.40% (-0.13) n218 | sec 0.67% (0.11) n218 | E1 0.00% (0.00) n222 | E2 0.62% (0.10) n222 | E3 0.00% (0.00) n222 | E4 0.65% (0.11) n222
+MM1-v3.2 + L3S no twin, pooled: wall 0.69% (0.08) n218 | mean 0.69% (0.08) n218 | sec 0.69% (0.08) n218 | E1 0.12% (0.02) n222 | E2 0.46% (0.07) n222 | E3 0.04% (0.01) n222 | E4 0.60% (0.09) n222
+MM1-v3.2 + posimb + AF4 no twin, pooled: wall 0.67% (0.11) n218 | mean 0.40% (-0.13) n218 | sec 0.67% (0.11) n218 | E1 0.00% (0.00) n222 | E2 0.62% (0.10) n222 | E3 0.00% (0.00) n222 | E4 0.65% (0.11) n222
+MM1-v3.2 + posimb + L3S no twin, pooled: wall 0.96% (0.20) n218 | mean 0.80% (-0.05) n218 | sec 0.96% (0.20) n218 | E1 0.12% (0.02) n222 | E2 0.78% (0.17) n222 | E3 0.04% (0.01) n222 | E4 0.89% (0.20) n222
+MM1-v3.2 + AF4 + L3S no twin, pooled: wall 0.69% (0.08) n218 | mean 0.69% (0.08) n218 | sec 0.69% (0.08) n218 | E1 0.12% (0.02) n222 | E2 0.46% (0.07) n222 | E3 0.04% (0.01) n222 | E4 0.60% (0.09) n222
+MM1-v3.2 + all three no twin, pooled: wall 0.96% (0.20) n218 | mean 0.80% (-0.05) n218 | sec 0.96% (0.20) n218 | E1 0.12% (0.02) n222 | E2 0.78% (0.17) n222 | E3 0.04% (0.01) n222 | E4 0.89% (0.20) n222
+MM1-v3.2 + posimb-mask no twin, pooled: wall 6.98% (-4.13) n193 | mean 7.16% (-4.34) n193 | sec 6.98% (-4.13) n193 | E1 0.00% (0.00) n198 | E2 6.22% (-3.57) n198 | E3 0.00% (0.00) n198 | E4 6.71% (-3.91) n198
+MM1-v3.2 + AF4 + posimb-mask no twin, pooled: wall 6.98% (-4.13) n193 | mean 7.16% (-4.34) n193 | sec 6.98% (-4.13) n193 | E1 0.00% (0.00) n198 | E2 6.22% (-3.57) n198 | E3 0.00% (0.00) n198 | E4 6.71% (-3.91) n198
+MM1-v2 (V_mv None, as coded) no twin, pooled: wall 9.73% (-7.14) n226 | mean 9.73% (-7.14) n226 | sec 9.73% (-7.14) n226 | E1 7.19% (6.38) n227 | E2 5.94% (-0.35) n227 | E3 1.68% (1.42) n227 | E4 8.55% (-5.51) n227
+MM1-v3.2 + mesh no twin, pooled: wall 6.61% (-3.81) n193 | mean 6.61% (-3.81) n193 | sec 6.61% (-3.81) n193 | E1 0.00% (0.00) n198 | E2 6.14% (-3.45) n198 | E3 0.00% (0.00) n198 | E4 6.45% (-3.66) n198
+MM1-v3.2 + AF4 + mesh no twin, pooled: wall 6.61% (-3.81) n193 | mean 6.61% (-3.81) n193 | sec 6.61% (-3.81) n193 | E1 0.00% (0.00) n198 | E2 6.14% (-3.45) n198 | E3 0.00% (0.00) n198 | E4 6.45% (-3.66) n198
+MM1-v3.2 + mask-ceiling no twin, pooled: wall 4.47% (-1.02) n193 | mean 0.00% (0.00) n193 | sec 4.47% (-1.02) n193 | E1 0.00% (0.00) n198 | E2 4.02% (-1.10) n198 | E3 0.00% (0.00) n198 | E4 4.32% (-1.03) n198
+MM1-v3.2 all cases (twins included), pooled: wall 0.00% (0.00) n232 | E1 0.00% (0.00) n232 | E3 0.00% (0.00) n232
+Sat 21 Nov 2026 07:41:43 PST step 3t scorer on the stand-in exact: slot job end rc 0; load 0.49

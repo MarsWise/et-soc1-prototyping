@@ -1,0 +1,5 @@
+# blind-e223 step 3: THE SCORER AND ITS READINGS, hashed Sat 21 Nov 2026 07:43:24 PST before the first read of any E223 measurement (stand-in tests 07:41:34-07:41:4x, exact and noise, rc 0)
+eb16138ef13a3db68156b7ca9c32ee45ea52764f823e528b8f2745b860ed7cfe  scripts/s03_score.py
+2631c1581a634f30309beb3bdb9f2ff44c357eeacde0b09c7af3d80e0b6415ae  READINGS-blind-e223.md
+de27f79256945de132c03525465ed691200bf6ae99e01f798db581396ce93a8c  scripts/s03s_standin.py
+7ce704cf5d29bd5c60213cfd3c6ec9aa53f0150e4d90d14c2e9593007085de0b  scripts/s03t_test.sh

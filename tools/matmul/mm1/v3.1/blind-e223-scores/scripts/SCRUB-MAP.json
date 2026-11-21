@@ -1,0 +1,361 @@
+{
+ "data": {
+  "forecasts-blind-e223.json": {
+   "replacements": [
+    {
+     "count": 2,
+     "from": "the round folder (a desk path)",
+     "to": "<WF>"
+    }
+   ],
+   "reverses_exactly": true,
+   "sha256_as_written": "1ac385e460646a4e7e91b419f6a70a55fc5f88c0a0971fa6166050545616c79d",
+   "sha256_in_land": "999f2e4043621cdf1864936bbb2e86cfee975b0f118dde76df8ec9c7be3ff561"
+  },
+  "inputs/nominal-check-amend.json": {
+   "replacements": [
+    {
+     "count": 1,
+     "from": "the round folder (a desk path)",
+     "to": "<WF>"
+    }
+   ],
+   "reverses_exactly": true,
+   "sha256_as_written": "6871d147f65f35e33d0b9cc950b5509408a180abb6286c6d428ec164af984d55",
+   "sha256_in_land": "611e74767d9baf1806222b375562fd49bdc2fd422ee959be825221fccf4d0742"
+  },
+  "inputs/nominal-check-decl.json": {
+   "replacements": [
+    {
+     "count": 1,
+     "from": "the round folder (a desk path)",
+     "to": "<WF>"
+    }
+   ],
+   "reverses_exactly": true,
+   "sha256_as_written": "68eeaf282a2aa13f4edff6a18aab4c17f9a7d960d4c342ac2184f60ba14938d8",
+   "sha256_in_land": "3257cc451cfe9415033bc674b955f6522d76a2ac9820ae250fc4f6d21e69e8d4"
+  }
+ },
+ "how": "desk paths replaced by placeholders: <WF> the round folder, <LAB> the lab clone, <GITHUB_SSH_PREFIX> the HTTPS rewrite value, <user> <group> the file owner and group in a listing; the replacements reversed in order give the as-run bytes (checked here)",
+ "logs": {
+  "p01-keys.log": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "33a5adeeb9ea1f436010531f003723a3f695ca61aef6f09db1aae805a15bfd29",
+   "sha256_in_land": "33a5adeeb9ea1f436010531f003723a3f695ca61aef6f09db1aae805a15bfd29"
+  },
+  "progress.txt": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "87c0e0cbb355559f37cbbe243116bef4432b874f0365f0b0a9cc350d7a1af9f1",
+   "sha256_in_land": "87c0e0cbb355559f37cbbe243116bef4432b874f0365f0b0a9cc350d7a1af9f1"
+  },
+  "s00-setup.log": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "1975c4e62ca305f628ef7ba3f25332d2b0ae4ebc59685af49691634c3946a27d",
+   "sha256_in_land": "1975c4e62ca305f628ef7ba3f25332d2b0ae4ebc59685af49691634c3946a27d"
+  },
+  "s00b-check.log": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "307be6605fcb43fc2fc9bbea396e68cbb44c383220036c38e919f4a7e2e37b3e",
+   "sha256_in_land": "307be6605fcb43fc2fc9bbea396e68cbb44c383220036c38e919f4a7e2e37b3e"
+  },
+  "s02a-conditions.log": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "3dacdbda6d494d1075a1c848a8894407f0a79117fc8bd92fbb60068bd2929df2",
+   "sha256_in_land": "3dacdbda6d494d1075a1c848a8894407f0a79117fc8bd92fbb60068bd2929df2"
+  },
+  "s02b-amend-measured.log": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "c2b75df8604b30806deafbbfd51313f1206bd094e39afbb102b9a1e35eb1fdf4",
+   "sha256_in_land": "c2b75df8604b30806deafbbfd51313f1206bd094e39afbb102b9a1e35eb1fdf4"
+  },
+  "s02b-amend-nominal.log": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "e3126afd4edb9e75ecac5a743f9d51507a7a7fa572617fe927b35f0385740985",
+   "sha256_in_land": "e3126afd4edb9e75ecac5a743f9d51507a7a7fa572617fe927b35f0385740985"
+  },
+  "s02b-measured.log": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "3eb32257175294ec210e1bff8963899fa0c3854907692a17e7d1cfb09f707650",
+   "sha256_in_land": "3eb32257175294ec210e1bff8963899fa0c3854907692a17e7d1cfb09f707650"
+  },
+  "s02b-nominal.log": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "9a775fecf655305f13dfae8873745ede273e5eaf80cbee2c81fdfe996ca23b4e",
+   "sha256_in_land": "9a775fecf655305f13dfae8873745ede273e5eaf80cbee2c81fdfe996ca23b4e"
+  },
+  "s02c-merge.log": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "d4e35839dee80aa0d810ced97472a29c1394310d32b67291541b69bf7ac48806",
+   "sha256_in_land": "d4e35839dee80aa0d810ced97472a29c1394310d32b67291541b69bf7ac48806"
+  },
+  "s02r-compare.log": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "93e1df848212936b60a4eaa9c3bf0d370b16b2e731acddab9c5f196c58d20e8e",
+   "sha256_in_land": "93e1df848212936b60a4eaa9c3bf0d370b16b2e731acddab9c5f196c58d20e8e"
+  },
+  "s02r-decl-rerun.log": {
+   "replacements": [
+    {
+     "count": 1,
+     "from": "the round folder (a desk path)",
+     "to": "<WF>"
+    }
+   ],
+   "reverses_exactly": true,
+   "sha256_as_written": "5f198e1f70b3bd5efe54e6abefeb3ed20e3a89c568e07b0d020c1ee2cabd4da1",
+   "sha256_in_land": "360bc3338e8e627dafa5f75db13b75180c49ddd54fb78ae1904a811a59fa6828"
+  },
+  "s03-score.log": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "d89c8c4571b56b90210f8848277e0e8f1bc3ac408084835696ed738c2440e217",
+   "sha256_in_land": "d89c8c4571b56b90210f8848277e0e8f1bc3ac408084835696ed738c2440e217"
+  },
+  "s03p-posthoc.log": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "a648e64831da8b4acaaf6aa797945151123cf3c182dbafe9c6364f5eff682d6b",
+   "sha256_in_land": "a648e64831da8b4acaaf6aa797945151123cf3c182dbafe9c6364f5eff682d6b"
+  },
+  "s03s-standin-exact.log": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "c045643d7b87469547552abc199d75c4c71e522f5cb9b0f77754f623cf77501a",
+   "sha256_in_land": "c045643d7b87469547552abc199d75c4c71e522f5cb9b0f77754f623cf77501a"
+  },
+  "s03s-standin-noise.log": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "430d5d93667d99d1ba65af40ad404ea7d14278dccc870966a36e4ad2f405e759",
+   "sha256_in_land": "430d5d93667d99d1ba65af40ad404ea7d14278dccc870966a36e4ad2f405e759"
+  },
+  "s03t-score-standin-exact.log": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "db46fb180995a2845b4aa4dfdb818a301b1daa3684ba8230d9c884a8ff5b7bd3",
+   "sha256_in_land": "db46fb180995a2845b4aa4dfdb818a301b1daa3684ba8230d9c884a8ff5b7bd3"
+  },
+  "s03t-score-standin-noise.log": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "9f740796a7332f70fa364f23d7daf1024c347a1b7b8b42988dc42ef18372f97c",
+   "sha256_in_land": "9f740796a7332f70fa364f23d7daf1024c347a1b7b8b42988dc42ef18372f97c"
+  },
+  "s04-recheck.log": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_written": "fa9685c575a4758d47e734d39acf7d78f7a0145515094fc61c7ea07c94349b88",
+   "sha256_in_land": "fa9685c575a4758d47e734d39acf7d78f7a0145515094fc61c7ea07c94349b88"
+  }
+ },
+ "scripts": {
+  "env.sh": {
+   "replacements": [
+    {
+     "count": 1,
+     "from": "the round folder (a desk path)",
+     "to": "<WF>"
+    },
+    {
+     "count": 1,
+     "from": "the lab clone (a desk path)",
+     "to": "<LAB>"
+    },
+    {
+     "count": 1,
+     "from": "the HTTPS rewrite value",
+     "to": "<GITHUB_SSH_PREFIX>"
+    }
+   ],
+   "reverses_exactly": true,
+   "sha256_as_run": "e2f3a1708e6304b3fe71037c37bb880a4ffaa810419046f19740705d00d37b9d",
+   "sha256_in_land": "39a10bf28b7f990f09a8eecdd3fecce6f359098a93b38ed8a8c38e586ff0f3b4"
+  },
+  "p01_keys.py": {
+   "replacements": [
+    {
+     "count": 1,
+     "from": "the lab clone (a desk path)",
+     "to": "<LAB>"
+    },
+    {
+     "count": 1,
+     "from": "the HTTPS rewrite value",
+     "to": "<GITHUB_SSH_PREFIX>"
+    }
+   ],
+   "reverses_exactly": true,
+   "sha256_as_run": "6b6bf13b96edde49a4a13f50fcb7b0238fb093d8dc7d51ac6910088113a21c25",
+   "sha256_in_land": "8ab9d4c96093864610164dadd30a6b935559d102260679f75553819c4254fd77"
+  },
+  "run_slot.sh": {
+   "replacements": [
+    {
+     "count": 1,
+     "from": "the round folder (a desk path)",
+     "to": "<WF>"
+    }
+   ],
+   "reverses_exactly": true,
+   "sha256_as_run": "87816e3fe59fe36696f9a2a976ccf66d51828fecdf8b3e118df0284b03c7b7f2",
+   "sha256_in_land": "0c81b7982f3f536db6a412253cda953d2b84f9f9162302ae215d89f4ab010a5d"
+  },
+  "s00_setup.sh": {
+   "replacements": [
+    {
+     "count": 1,
+     "from": "the round folder (a desk path)",
+     "to": "<WF>"
+    }
+   ],
+   "reverses_exactly": true,
+   "sha256_as_run": "1b11c5f62b3c04dc894a196079baa37906ec90ee485b69550137e6054a65a5df",
+   "sha256_in_land": "37fbf496e1021d0018c42ca5cea66e829711412581e13d62c0a879969cc836ce"
+  },
+  "s00b_check.py": {
+   "replacements": [
+    {
+     "count": 1,
+     "from": "the lab clone (a desk path)",
+     "to": "<LAB>"
+    },
+    {
+     "count": 1,
+     "from": "the HTTPS rewrite value",
+     "to": "<GITHUB_SSH_PREFIX>"
+    }
+   ],
+   "reverses_exactly": true,
+   "sha256_as_run": "3a089dc17c367cd1c78cfb0b3389874aa84bd2fd13f22a67cd4e9e9a8fbd0a5e",
+   "sha256_in_land": "7d25079e18962e8a4d793f70519955cdedee4af8cca989e2c654e0a2631b118a"
+  },
+  "s02a_conditions.py": {
+   "replacements": [
+    {
+     "count": 1,
+     "from": "the lab clone (a desk path)",
+     "to": "<LAB>"
+    },
+    {
+     "count": 1,
+     "from": "the HTTPS rewrite value",
+     "to": "<GITHUB_SSH_PREFIX>"
+    }
+   ],
+   "reverses_exactly": true,
+   "sha256_as_run": "b52c7dd5849d8ffe3695fc99dd1d1ddc65c5d96c7cea5d7eae8dbdce43a87c32",
+   "sha256_in_land": "9b0683243eda0f88daaded4297098ed5fd088ce70e236540be5c422a7949ed52"
+  },
+  "s02b_amend.py": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_run": "7491e591cb4a90e1693ed5c845432a38bc0ec2ba11c6b102ec1bbb2be4e41c68",
+   "sha256_in_land": "7491e591cb4a90e1693ed5c845432a38bc0ec2ba11c6b102ec1bbb2be4e41c68"
+  },
+  "s02b_forecast.py": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_run": "0bfb660dac94019e28a050390cf6bb7cca4a179b1ddc1144f6df22e34363028d",
+   "sha256_in_land": "0bfb660dac94019e28a050390cf6bb7cca4a179b1ddc1144f6df22e34363028d"
+  },
+  "s02c_merge.py": {
+   "replacements": [
+    {
+     "count": 1,
+     "from_base64": "YXQgdGhlIGxhbmUgcm9vdC4=",
+     "to": "at the lane top folder."
+    }
+   ],
+   "reverses_exactly": true,
+   "sha256_as_run": "73b577dbab7dc51e40a54236ae76fb98ce1a20e85650f896a5108298e8508298",
+   "sha256_in_land": "a0aeb64851e20fc987b25b38ae559d224fd28c9fa862168649a8de63ce84dde6"
+  },
+  "s02r_compare.py": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_run": "8e327e9724380e0f5e95493f857c70bbd1a735453ba4bd8a9a4c225ded966313",
+   "sha256_in_land": "8e327e9724380e0f5e95493f857c70bbd1a735453ba4bd8a9a4c225ded966313"
+  },
+  "s03_score.py": {
+   "replacements": [
+    {
+     "count": 1,
+     "from": "the lab clone (a desk path)",
+     "to": "<LAB>"
+    },
+    {
+     "count": 1,
+     "from": "the HTTPS rewrite value",
+     "to": "<GITHUB_SSH_PREFIX>"
+    }
+   ],
+   "reverses_exactly": true,
+   "sha256_as_run": "eb16138ef13a3db68156b7ca9c32ee45ea52764f823e528b8f2745b860ed7cfe",
+   "sha256_in_land": "9de480bd18361b91c6d8b1aac5db28618e48ec0bf0eca0666be97df63206bc45"
+  },
+  "s03p_posthoc.py": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_run": "5d874a9f528d4f9d00efa50be960828e73033c86b9b11c68820062d8df0c3043",
+   "sha256_in_land": "5d874a9f528d4f9d00efa50be960828e73033c86b9b11c68820062d8df0c3043"
+  },
+  "s03s_standin.py": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_run": "de27f79256945de132c03525465ed691200bf6ae99e01f798db581396ce93a8c",
+   "sha256_in_land": "de27f79256945de132c03525465ed691200bf6ae99e01f798db581396ce93a8c"
+  },
+  "s03t_test.sh": {
+   "replacements": [
+    {
+     "count": 1,
+     "from": "the round folder (a desk path)",
+     "to": "<WF>"
+    }
+   ],
+   "reverses_exactly": true,
+   "sha256_as_run": "7ce704cf5d29bd5c60213cfd3c6ec9aa53f0150e4d90d14c2e9593007085de0b",
+   "sha256_in_land": "e73f572b30b4043d88fc9dff8726cdfb13546a137da19e7c7e9c30ddaba40958"
+  },
+  "s04_recheck.py": {
+   "replacements": [
+    {
+     "count": 1,
+     "from": "the round folder (a desk path)",
+     "to": "<WF>"
+    },
+    {
+     "count": 1,
+     "from": "the lab clone (a desk path)",
+     "to": "<LAB>"
+    },
+    {
+     "count": 1,
+     "from": "the HTTPS rewrite value",
+     "to": "<GITHUB_SSH_PREFIX>"
+    }
+   ],
+   "reverses_exactly": true,
+   "sha256_as_run": "28712835c81beb7168652274077e33d4f94aa5cb2dd1f2c0504cf4b8f4028b7a",
+   "sha256_in_land": "6b2080bdd6038556750e89307c712b3a165be458cb9156b44713dffa86c64855"
+  },
+  "s05_land.py": {
+   "replacements": [],
+   "reverses_exactly": true,
+   "sha256_as_run": "9c5a3b8561e1ac4d81e47637d1c4d0075b074c31d7cb43a08f900171043119c3",
+   "sha256_in_land": "9c5a3b8561e1ac4d81e47637d1c4d0075b074c31d7cb43a08f900171043119c3"
+  }
+ }
+}

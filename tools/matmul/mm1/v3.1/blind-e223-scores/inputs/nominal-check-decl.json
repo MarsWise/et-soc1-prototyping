@@ -1,0 +1,82 @@
+{
+ "caller": "OUT/decl-e223/scripts/s02b_nominal.py 266eb6db",
+ "caller_import_record": {
+  "candidates": {
+   "MM1-v3.2 + AF4": {
+    "constants_pJ": [
+     236.34929517819657,
+     597.3449869166602
+    ],
+    "maker": "models_e224.af4_rows (s03_freeze per-row form)"
+   },
+   "MM1-v3.2 + L3S": {
+    "lam": 0.6908933059768666,
+    "maker": "models_e224: term_l3s.ModelL3S"
+   },
+   "MM1-v3.2 + posimb": {
+    "a_hop": 0.1333333152086018,
+    "a_lag": 0.4367172478570998,
+    "maker": "models_e224.posimb_rows (h01_freeze per-row form)"
+   },
+   "MM1-v3.2 + posimb-mask": {
+    "constants": {
+     "a_al": -0.1046901474717002,
+     "a_hop": 0.4117348711927109,
+     "a_lag": 0.33491919909092666
+    },
+    "maker": "posimb_mask.Model (Q238, FROZEN.txt 0cd8e9da)"
+   }
+  },
+  "lab_commit": "c661275c2dc4ec485eba70ea352247f238682e7a",
+  "sha256sum_c": {
+   "MM1-v2": 114,
+   "MM1-v3": 170,
+   "MM1-v3.1": 64,
+   "MM1-v3.2": 58,
+   "SHA256SUMS-e224-kit": 120,
+   "SHA256SUMS-e224-registration": 31,
+   "gemmlnc-af4": 43,
+   "l3s": 32,
+   "posimb": 34,
+   "posimb-mask": 47,
+   "posimb-mask FROZEN.txt lines": 46
+  }
+ },
+ "nominal_check": {
+  "VERDICT": "SAME PROCEDURE: the imported caller re-makes the frozen nominal forecasts bit for bit",
+  "cases": 695,
+  "made_keys_equal_frozen (REPORTED: the frozen run made its maker checks first, in the same process)": {
+   "l3s_records_made": [
+    false,
+    33,
+    31
+   ],
+   "posimb_features_made": [
+    true,
+    133,
+    133
+   ],
+   "posimb_mask_features_made": [
+    true,
+    117,
+    117
+   ]
+  },
+  "vs_fc-nominal.json": {
+   "differ": 0,
+   "fields": 193210,
+   "first": []
+  },
+  "vs_forecasts-nominal-e223.json": {
+   "differ": 0,
+   "fields": 193210,
+   "first": []
+  }
+ },
+ "nominal_selfcheck": true,
+ "numpy": "1.26.4",
+ "python": "3.12.3",
+ "started_pst": "Sat 21 Nov 2026 07:22:40 PST",
+ "tmpdir": "<WF>/out/blind-e223/work/tmp",
+ "what": "blind-e223 step 2b: the declaration's 13 columns by its caller, imported unchanged, at the declared NOMINAL conditions (self-check)"
+}

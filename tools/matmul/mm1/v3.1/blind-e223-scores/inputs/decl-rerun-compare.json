@@ -1,0 +1,46 @@
+{
+ "what": "blind-e223: decl-e223's s02b_nominal.py re-run unchanged (--test) against its frozen fc-nominal.json",
+ "fields_compared": 193210,
+ "differing": 0,
+ "examples": [],
+ "cases": 695,
+ "cases_rerun": 695,
+ "models": [
+  "MM1-v3.2",
+  "MM1-v3.3",
+  "MM1-v3.1",
+  "MM1-v3",
+  "MM1-v2",
+  "MM1-v3.2 + posimb",
+  "MM1-v3.2 + L3S",
+  "MM1-v3.2 + posimb + AF4",
+  "MM1-v3.2 + posimb + L3S",
+  "MM1-v3.2 + AF4 + L3S",
+  "MM1-v3.2 + all three",
+  "MM1-v3.2 + posimb-mask",
+  "MM1-v3.2 + AF4 + posimb-mask"
+ ],
+ "checks_equal": true,
+ "checks_rerun": {
+  "A_e224_forecasts_remade": {
+   "fields": [
+    "cycles_per_op_wall",
+    "cycles_per_op_mean",
+    "T_op_us",
+    "W_over_idle",
+    "A_W",
+    "B_W_us"
+   ],
+   "rows": 2431,
+   "worst_rel": 0.0
+  },
+  "A_posimb_features_made_and_dropped": 11,
+  "B_posimb_mask_remade": {
+   "posimb_mask_features_made_for_the_check": 0,
+   "rows": 294,
+   "worst_rel": 0.0
+  }
+ },
+ "test_run_flag": true,
+ "frozen_sha256": "ce01e77fec05f13c6bf95464e289bf0bd1ac785e97aa935b8201850b44dd4b50"
+}

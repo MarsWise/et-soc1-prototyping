@@ -1,0 +1,20 @@
+start Sat 21 Nov 2026 07:19:11 PST
+GitHub main a517aa7def8fe7cc1d4027ac8cbd696adc52ae4a ; LAB HEAD a517aa7def8fe7cc1d4027ac8cbd696adc52ae4a
+LAB status lines: 0
+--- the last commits on main
+a517aa7de 2026-11-21 07:08:09 -0800 E223 data, dated notes 1 for its three aifoundry2 sessions (post hoc, after verify-e223d HOLDS WITH FIXES): a2c0-S3's W1 FAI
+7d540724e 2026-11-21 04:48:44 -0800 E223 data: session a2c0-S3 of the model session's seventh matmul sweep 1121-mmsweep7 on aifoundry2 card 0 under its governor
+3047b8dcc 2026-11-21 04:10:46 -0800 E223 data: session a2c0-S2 of the model session's seventh matmul sweep 1121-mmsweep7 on aifoundry2 card 0 under its governor
+2ef1ea15d 2026-11-21 03:52:06 -0800 The mask reference 'MM1-v3.2 + mask-ceiling' (a random forest on 22 mask and shape features; REPORTED, never a model candida
+234bf5c59 2026-11-21 03:51:50 -0800 The MM1-v3.4 candidate 'MM1-v3.2 + mesh' (MM1-v3.2's place map moved by the L3's set-associative miss shares and its latenci
+3cbff1d0a 2026-11-21 03:50:09 -0800 The MM1-v3.4 candidate 'MM1-v3.2 + posimb-mask' (posimb's layout term refitted on the mask data through E224 with one alignm
+791309ed2 2026-11-21 03:39:00 -0800 E223 data: session a2c0-S1 of the model session's seventh matmul sweep 1121-mmsweep7 on aifoundry2 card 0 under its governor
+ceeb1c633 2026-11-21 03:36:02 -0800 E223 registered by its post (01:25:49 PST, before any datum): the model session's seventh matmul sweep 1121-mmsweep7 - 299 g
+--- E223's data folders on main (names only)
+docs/reports/data/2026-11-21-e223-mmsweep7-a2c0-S1
+docs/reports/data/2026-11-21-e223-mmsweep7-a2c0-S2
+docs/reports/data/2026-11-21-e223-mmsweep7-a2c0-S3
+--- what changed on main since decl-e223's work copy (c661275c) in the paths it holds (name-status, first 60)
+    148 A
+(end of the non-addition list)
+end Sat 21 Nov 2026 07:19:12 PST
